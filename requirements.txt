@@ -1,0 +1,8 @@
+<<<<<<< HEAD
+selenium
+pandas
+=======
+selenium
+pandas
+>>>>>>> 99ef3dc0f176a22ea5e3e038adce2f69eb152a58
+webdriver-manager
